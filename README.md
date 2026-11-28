@@ -132,6 +132,7 @@ O backend deve estar iniciado antes dos testes HTTP.
 ## Documentação
 
 - [Manual de Instalação](Manuais/MANUAL_INSTALACAO.md)
+- [Manual do Banco de Dados](Manuais/MANUAL_BANCO_DADOS.md)
 - [Manual de Operação](Manuais/MANUAL_OPERACAO.md)
 - [Manual do Usuário](Manuais/MANUAL_USUARIO.md)
 

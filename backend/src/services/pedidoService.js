@@ -303,7 +303,9 @@ async function criarPedido(dados, usuarioAutenticado) {
         );
     }
 
-    const data = validarData(dados.data);
+    const data = usuarioAutenticado.perfil === 'administrador'
+        ? validarData(dados.data)
+        : null;
     const endereco = await obterEndereco(idusuario, enderecoInformado);
     await validarCepExistente(endereco.cep);
 
@@ -800,7 +802,7 @@ async function removerItemPedido(pedidoIdInformado, produtoIdInformado, usuarioA
         }
 
         const item = await client.query(
-            `SELECT quantidade_reservada
+            `SELECT quantidade, quantidade_reservada
              FROM produto_pedido
              WHERE idpedido = $1 AND idproduto = $2
              FOR UPDATE`,

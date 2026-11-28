@@ -122,8 +122,10 @@ function Estoque() {
             }, 3000);
         },
 
-        onError: () => {
-            setMensagem("Não foi possível atualizar o produto.");
+        onError: (error) => {
+            setMensagem(
+                error?.message || "Não foi possível atualizar o produto."
+            );
 
             setTimeout(() => {
                 setMensagem("");
@@ -146,8 +148,10 @@ function Estoque() {
             }, 3000);
         },
 
-        onError: () => {
-            setMensagem("Não foi possível cadastrar o produto.");
+        onError: (error) => {
+            setMensagem(
+                error?.message || "Não foi possível cadastrar o produto."
+            );
 
             setTimeout(() => {
                 setMensagem("");
@@ -170,8 +174,10 @@ function Estoque() {
             }, 3000);
         },
 
-        onError: () => {
-            setMensagem("Não foi possível excluir o produto.");
+        onError: (error) => {
+            setMensagem(
+                error?.message || "Não foi possível excluir o produto."
+            );
 
             setTimeout(() => {
                 setMensagem("");
@@ -271,16 +277,20 @@ function Estoque() {
             produto.tag = dados.tag.trim();
         }
 
-        if (produtoSelecionado) {
-            await atualizarProdutoMutation.mutateAsync({
-                id: produtoSelecionado.id,
-                produto
-            });
-        } else {
-            await criarProdutoMutation.mutateAsync(produto);
-        }
+        try {
+            if (produtoSelecionado) {
+                await atualizarProdutoMutation.mutateAsync({
+                    id: produtoSelecionado.id,
+                    produto
+                });
+            } else {
+                await criarProdutoMutation.mutateAsync(produto);
+            }
 
-        fecharModal();
+            fecharModal();
+        } catch {
+            // O erro já é exibido pelo onError; o modal fica aberto para correção.
+        }
     }
 
     async function alterarEstoque(produto, novaQuantidade) {
@@ -288,12 +298,16 @@ function Estoque() {
             return;
         }
 
-        await atualizarProdutoMutation.mutateAsync({
-            id: produto.id,
-            produto: {
-                quantidadeDisponivel: novaQuantidade
-            }
-        });
+        try {
+            await atualizarProdutoMutation.mutateAsync({
+                id: produto.id,
+                produto: {
+                    quantidadeDisponivel: novaQuantidade
+                }
+            });
+        } catch {
+            // O erro já é exibido pelo onError.
+        }
     }
 
     async function removerProduto(produto) {
@@ -305,7 +319,11 @@ function Estoque() {
             return;
         }
 
-        await excluirProdutoMutation.mutateAsync(produto.id);
+        try {
+            await excluirProdutoMutation.mutateAsync(produto.id);
+        } catch {
+            // O erro já é exibido pelo onError.
+        }
     }
 
     function obterNomeCategoria(categoriaId) {

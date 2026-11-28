@@ -1,4 +1,4 @@
-# Manual de Operação 
+# Manual de Operação
 
 ## 1. Objetivo
 
@@ -38,23 +38,6 @@ Na pasta `frontend/`, abra um segundo terminal e execute:
 
 ``` bash
 npm run dev
-```
-
-O Vite informará o endereço da aplicação, normalmente:
-
-``` text
-http://localhost:5173
-```
-
-Abra esse endereço em um navegador.
-
-## 4. Parar a aplicação
-
-Para interromper qualquer um dos servidores, selecione o respectivo
-terminal e pressione:
-
-``` text
-CTRL + C
 ```
 
 Para utilizar novamente a aplicação, inicie o backend e o frontend
@@ -196,19 +179,16 @@ e do backend.
 
 ## 11. Build para produção
 
-Para gerar a versão de produção do frontend, execute:
+Na pasta `frontend/`:
 
-``` bash
+```bash
 npm run build
+npm run preview   # opcional, para conferir a build localmente
 ```
 
-O Vite realizará o processo de build conforme a configuração do projeto.
-
-Para visualizar a build localmente, pode ser utilizado:
-
-``` bash
-npm run preview
-```
+Em produção, defina `NODE_ENV=production` no backend (o cookie de sessão
+passa a exigir HTTPS) e ajuste `FRONTEND_URL` e `VITE_API_URL` para os
+endereços reais.
 
 ## 12. Encerramento
 

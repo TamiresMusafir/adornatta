@@ -18,6 +18,7 @@ import {
 
 const STATUS_PEDIDO = [
     "Em análise",
+    "Confirmado",
     "Em preparação",
     "Enviado",
     "Entregue",
@@ -48,6 +49,9 @@ function obterClasseStatus(status) {
     switch (status) {
         case "Em análise":
             return "bg-warning-subtle text-warning-emphasis";
+        
+        case "Confirmado":
+            return "bg-success-subtle text-success-emphasis";
 
         case "Em preparação":
             return "bg-primary-subtle text-primary";
@@ -228,6 +232,8 @@ function Pedidos() {
     ).length;
 
     function abrirDetalhes(pedido) {
+        atualizarStatusMutation.reset();
+        setPedidoSelecionado(pedido);
         setPedidoSelecionado(pedido);
         setNovoStatus(pedido.status);
     }
@@ -735,13 +741,16 @@ function Pedidos() {
                                             </div>
 
                                             <div className="col-12">
-                                                <span className="text-muted small">
-                                                    Endereço
+                                                <span className="text-muted small"></span>                                          <span className="text-muted small">
+                                                    Endereço de entrega
                                                 </span>
 
                                                 <strong className="d-block mt-1">
+                                                    {/* Usa o endereço gravado no pedido; o do cadastro pode ter mudado depois. */}
                                                     {formatarEndereco(
-                                                        clienteSelecionado
+                                                        pedidoSelecionado.enderecoEntrega
+                                                            ? { endereco: pedidoSelecionado.enderecoEntrega }
+                                                            : clienteSelecionado
                                                     )}
                                                 </strong>
                                             </div>
@@ -790,11 +799,12 @@ function Pedidos() {
 
                                         <div className="col-md-6">
                                             <span className="text-muted small">
-                                                ID da forma de pagamento
+                                                Status do pagamento          
                                             </span>
 
-                                            <strong className="d-block mt-1">
-                                                {pedidoSelecionado.formaPagamentoId ||
+                                            {/* O pedido só pode avançar além de "Em análise" com pagamento aprovado. */}
+                                            <strong className="d-block mt-1 text-capitalize">
+                                                {pedidoSelecionado.statusPagamento ||
                                                     "Não informado"}
                                             </strong>
                                         </div>
@@ -842,9 +852,8 @@ function Pedidos() {
                                         className="alert alert-danger mt-4 mb-0"
                                         role="alert"
                                     >
-                                        Não foi possível
-                                        atualizar o status
-                                        do pedido.
+                                        {atualizarStatusMutation.error?.message ||
+                                            "Não foi possível atualizar o status do pedido."}
                                     </div>
                                 )}
                             </div>
