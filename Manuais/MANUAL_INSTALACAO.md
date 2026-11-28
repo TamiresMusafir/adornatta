@@ -43,7 +43,7 @@ pasta do usuário, sem `sudo`:
 
 ```bash
 sudo apt install curl     # se o curl não estiver instalado
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+curl -o- [https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh](https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh) | bash
 source ~/.bashrc
 nvm install 22
 node -v    # deve exibir v22.12 ou superior
@@ -58,7 +58,7 @@ PowerShell com `node -v`.
 ## 4. Obter o código e instalar as dependências
 
 ```bash
-git clone https://github.com/TamiresMusafir/adornatta.git
+git clone [https://github.com/TamiresMusafir/adornatta.git](https://github.com/TamiresMusafir/adornatta.git)
 cd adornatta
 
 cd backend
@@ -88,9 +88,11 @@ NODE_ENV=development
 FRONTEND_URL=http://localhost:5173
 DB_HOST=localhost
 DB_PORT=5432
-DB_NAME=adornatta
-DB_USER=adornatta_login
-DB_PASSWORD=senha_app_dev
+DB_NAME=
+DB_SSL=false
+DB_SSL_REJECT_UNAUTHORIZED=true
+DB_USER=
+DB_PASSWORD=
 DB_ROLE=adornatta_app
 DB_MIGRATION_USER=adornatta_migr
 DB_MIGRATION_PASSWORD=senha_migr_dev

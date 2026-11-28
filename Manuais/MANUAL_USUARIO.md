@@ -262,17 +262,21 @@ Regras para alterar o status:
 
 ### 15.4 Vendas
 
-A página **Vendas** é de consulta. Uma venda corresponde a um pedido cujo
-pagamento foi aprovado pelo Mercado Pago; não há registro manual de vendas.
+Na página **Vendas**, o administrador pode consultar vendas confirmadas
+pela integração de pagamento.
 
 A tela apresenta:
 
--   total de vendas;
+-   vendas confirmadas;
 -   vendas realizadas no mês;
 -   faturamento do mês;
--   histórico de vendas, com busca;
--   detalhes de cada venda (cliente, data, forma de pagamento, status do
-    pedido e produtos).
+-   histórico de vendas;
+-   busca por vendas.
+-   itens, quantidade e valor de cada pedido confirmado.
+
+Uma venda aparece após a aprovação do pagamento pelo Mercado Pago.
+A baixa de estoque relacionada ao pedido deve ocorrer automaticamente
+no fluxo da API.
 
 ## 16. Contato
 
