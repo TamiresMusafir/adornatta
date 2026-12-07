@@ -1,21 +1,22 @@
-# AV2 de GPTI — Status Reports 1 a 3
+# AV2 de GPTI
 
 Repositório: https://github.com/TamiresMusafir/adornatta
 
-A nota abaixo é dos três relatórios. O termo de encerramento é a entrega de 07/12 e entra na soma depois. A nota é do grupo.
+A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do grupo.
 
-| Aluno | Nota destes três relatórios |
+| Aluno | Nota |
 | --- | ---: |
-| Fernando Lira Barbosa | 67/75 |
-| Matheus Dinis Francellino | 67/75 |
-| Gabriel Felipe Martins da Silva | 67/75 |
-| Igor Roberto da Silva Tabelini | 67/75 |
+| Fernando Lira Barbosa | 87/100 |
+| Matheus Dinis Francellino | 87/100 |
+| Gabriel Felipe Martins da Silva | 87/100 |
+| Igor Roberto da Silva Tabelini | 87/100 |
 
 | Relatório | Arquivo | Nota |
 | --- | --- | ---: |
 | Status Report 1 | `GPTI_docs/status_report1.md` | 21/25 |
 | Status Report 2 | `GPTI_docs/status_report2.md` | 23/25 |
 | Status Report 3 | `GPTI_docs/status_report_3.md` | 23/25 |
+| Termo de encerramento | `GPTI_docs/termo-de-encerramento-adornatta.md` | 20/25 |
 
 ## Status Report 1 — 21/25
 
@@ -31,6 +32,12 @@ Data de status e período, situação com número e justificativa, escopo desde 
 
 Corte em 16/11/2026. Atualiza escopo, valor agregado e custo, registra partes interessadas e comunicações do plano, riscos, qualidade e as decisões pedidas no Report 2. Os dois pontos ficam em comunicação cuja evidência de recebimento o relatório não junta ao envio.
 
-## Encerramento
+## Termo de encerramento — 20/25
 
-O link do Teams aponta a pasta `GPTI_docs` na `main`. O termo lido é `GPTI_docs/termo-de-encerramento-adornatta.md`. A nota desse documento não entra aqui.
+O arquivo está em `GPTI_docs/termo-de-encerramento-adornatta.md`, na `main`.
+
+São 5 pontos do termo de abertura, 4 das seis áreas, 1 do que ficou de fora, 5 de desempenho e arquivo e 5 de lições.
+
+A seção 2 confere os critérios do termo de abertura. A seção 4 percorre escopo, tempo, custo, qualidade, riscos e comunicações, com previsto e realizado. A seção 8 declara os documentos vivos no estado final, e a seção 9 os lista. As lições têm fato, causa e uso. A seção 10 traz a linha "Patrocinador — assino aqui para encerrar o projeto", em branco.
+
+Dois pontos ficam na seção 4.5. O texto diz que só o R-5 está fechado, e os demais seguem em aberto. O ponto restante fica nas seções 1 e 5: o tipo de encerramento está em branco, a recomendação é encerrar com ressalvas, e as retiradas continuam sem autorização, com a linha de base sem mudança.
