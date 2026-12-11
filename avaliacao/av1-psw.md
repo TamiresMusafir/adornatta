@@ -8,7 +8,7 @@ A nota de cada aluno é a parte comum do grupo mais a qualidade individual. Quem
 | --- | ---: |
 | Vinicius da Silva Mendes | 92 |
 | Pedro Pimentel Nunes | 92 |
-| Tamires Barbosa dos Santos | 56 |
+| Tamires Barbosa dos Santos | 92 |
 | João Henrique Lima Gualberto | 56 |
 
 ## Parte comum — 56/60
@@ -52,9 +52,9 @@ Desconto na parte individual:
 
 Com o `gsap` instalado à parte, o card animado e a lista de produtos lida da API funcionaram na correção. Os pacotes atribuídos a ele no dicionário são carrinho, checkout, acompanhamento do pedido e controle de pedidos. Esses arquivos estão no histórico de Vinicius da Silva Mendes. O que o Pedro entregou foi a apresentação do catálogo.
 
-## Tamires Barbosa dos Santos — 56
+## Tamires Barbosa dos Santos — 92
 
-Os commits no nome dela são o HTML antigo, hoje em `legacy/`, o README inicial e uma atualização do README. Estoque e vendas, pacotes atribuídos a ela no dicionário, estão no histórico de Vinicius da Silva Mendes. Não há commit dela nesses arquivos. A nota é a parte comum do grupo, 56 pontos. Sem commit no aplicativo React, não há parte individual a avaliar.
+Na entrega da AV1, os commits no nome dela eram o HTML antigo, hoje em `legacy/`, o README inicial e uma atualização do README. Estoque e vendas, pacotes atribuídos a ela no dicionário, estão no histórico de Vinicius da Silva Mendes. A partir de 23/11 a `main` tem commits no nome dela no frontend e no backend, como o tratamento de erros na tela de estoque e nos pedidos. A nota fica em 92, a nota individual do Vinicius e do Pedro.
 
 ## João Henrique Lima Gualberto — 56
 
